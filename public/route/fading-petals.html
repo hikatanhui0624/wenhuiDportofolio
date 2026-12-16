@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fading Petals with Chains — Wenhui Dong</title>
+<meta name="description" content="An interactive installation about appearance anxiety. Interviews, flower studies, face tracking and three motion posters by Wenhui Dong.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/undergrad.css">
+<link rel="stylesheet" href="assets/petals.css">
+<script defer src="assets/js/undergrad.js"></script>
+<script defer src="assets/js/petals.js"></script>
+</head>
+<body class="petals" id="top">
+<header><div class="bar wrap">
+ <a class="mark" href="#top" aria-label="Back to top">hika<span> / 05</span></a>
+ <nav aria-label="Project sections">
+  <a href="#research">Research</a><a href="#visuals">Visuals</a><a href="#interaction">Interaction</a><a href="#posters">Posters</a><a href="#exhibition">Exhibition</a>
+ </nav>
+ <a class="back" href="index.html#petals">← Back to work</a>
+</div></header>
+<main>
+<section class="cover" aria-labelledby="title">
+ <div class="dust" aria-hidden="true">
+  <img src="assets/covers/petals-1684.webp" alt="" width="1684" height="1191" fetchpriority="high">
+  <svg viewBox="0 0 760 820" preserveAspectRatio="xMidYMid slice" fill="none">
+   <g stroke="#ffeae6" stroke-width=".8" opacity=".55">
+    <path d="M785 55C183 52 -309 603 618 878"/>
+    <path d="M785 166C273 141 -132 629 801 815"/>
+    <path d="M785 288C433 229 22 588 774 675"/>
+   </g>
+   <circle cx="333.93" cy="164.56" r="6" fill="#ff746f"/>
+   <circle cx="257.82" cy="394.45" r="6" fill="#e1df79"/>
+   <circle cx="401.82" cy="564.11" r="6" fill="#74c0f6"/>
+  </svg>
+ </div>
+ <div class="wrap lead">
+  <div class="byline">Interactive installation <span> / </span> 2025</div>
+  <h1 id="title">Fading Petals<br><em>with Chains</em></h1>
+  <p class="chinese" lang="zh-Hans">赏花勿审花</p>
+  <p class="intro">A blink changes the flower. A smile makes it wilt. An interactive portrait explores how everyday comments about women’s appearance can turn into self-scrutiny.</p>
+  <a class="watch" href="#posters"><span aria-hidden="true">▶</span> View motion posters</a>
+ </div>
+ <dl class="wrap credits">
+  <div><dt>Individual project</dt><dd>Wenhui Dong</dd></div>
+  <div><dt>My role</dt><dd>Visual design, interaction and motion</dd></div>
+  <div><dt>Tools</dt><dd>TouchDesigner, MediaPipe and generative AI</dd></div>
+ </dl>
+</section>
+
+<section id="research" class="chapter"><div class="wrap">
+ <div class="eyebrow"><span>01 / Interviews</span><i></i></div>
+ <div class="heading"><h2>When advice<br> becomes <em>pressure.</em></h2><p>I asked women in my circle about comments on their appearance. They shared messages from partners, described expectations at work and recalled jokes among friends. I grouped these accounts by relationship, then chose a different flower for each setting.</p></div><p class="note">Anonymous excerpts from the project materials, with English translations.</p>
+ <article class="account rose">
+  <div class="relation"><small>01 / Intimacy</small><h3>Rose</h3><span>Thorns　<span lang="zh-Hans">刺</span></span></div>
+  <blockquote><p>“That hairstyle doesn’t really suit you. Why not try something more feminine?”</p><p lang="zh-Hans">“这个发型不太适合你，要不要换个更有女人味的？”</p></blockquote>
+  <p>In messages from partners, advice about hair, clothing and weight often came with a comparison. I wound thorns around a rose to show how a gesture of affection can hurt.</p>
+ </article>
+ <article class="account lily">
+  <div class="relation"><small>02 / Workplace</small><h3>Lily</h3><span>Frame　<span lang="zh-Hans">框</span></span></div>
+  <blockquote><p>“You’re very capable, but looking a little better would help.”</p><p lang="zh-Hans">“虽然你能力强，但外形再加分一点会更好。”</p></blockquote>
+  <p>Women described being judged on their looks alongside their work. I confined the lily’s long stems and open petals to a frame, like a set of unwritten rules for looking professional.</p>
+ </article>
+ <article class="account daisy">
+  <div class="relation"><small>03 / Peers</small><h3>Daisy</h3><span>Eyes　<span lang="zh-Hans">眼</span></span></div>
+  <blockquote><p>“I think smiling makes you look a bit older. Could you smile less?”</p><p lang="zh-Hans">“我觉得你笑起来有点显老，能不能少笑点？”</p></blockquote>
+  <p>Friends recalled jokes about photos and comparisons on social media. I clustered daisies so their centres look back at the viewer like a crowd of watching eyes.</p>
+ </article>
+</div></section>
+
+<section id="visuals" class="chapter"><div class="wrap">
+ <div class="eyebrow"><span>02 / Visual development</span><i></i></div>
+ <div class="heading"><h2>From outline<br> to <em>particles.</em></h2><p>I sketched the silhouette of each flower and used generative AI to explore glass-like surfaces and reflected light. I turned the images into models, then broke their surfaces into particles in TouchDesigner.</p></div><div class="studies">
+ <div class="study rose">
+  <div><small>01 / Intimacy</small><h3>Rose</h3></div><figure><button type="button" class="view" aria-label="Enlarge · Rose · Sketch"><img src="assets/petals/rose-sketch.webp" width="740" height="1193" alt="Rose · Sketch" loading="lazy" decoding="async"></button><figcaption>Sketch</figcaption></figure><figure><button type="button" class="view" aria-label="Enlarge · Rose · AI-generated image"><img src="assets/petals/rose-image.webp" width="1024" height="1024" alt="Rose · AI-generated image" loading="lazy" decoding="async"></button><figcaption>AI-generated image</figcaption></figure><figure><button type="button" class="view" aria-label="Enlarge · Rose · 3D model"><img src="assets/petals/rose-model.webp" width="536" height="572" alt="Rose · 3D model" loading="lazy" decoding="async"></button><figcaption>3D model</figcaption></figure></div>
+ <div class="study lily">
+  <div><small>02 / Workplace</small><h3>Lily</h3></div><figure><button type="button" class="view" aria-label="Enlarge · Lily · Sketch"><img src="assets/petals/lily-sketch.webp" width="740" height="1193" alt="Lily · Sketch" loading="lazy" decoding="async"></button><figcaption>Sketch</figcaption></figure><figure><button type="button" class="view" aria-label="Enlarge · Lily · AI-generated image"><img src="assets/petals/lily-image.webp" width="1024" height="1024" alt="Lily · AI-generated image" loading="lazy" decoding="async"></button><figcaption>AI-generated image</figcaption></figure><figure><button type="button" class="view" aria-label="Enlarge · Lily · 3D model"><img src="assets/petals/lily-model.webp" width="536" height="568" alt="Lily · 3D model" loading="lazy" decoding="async"></button><figcaption>3D model</figcaption></figure></div>
+ <div class="study daisy">
+  <div><small>03 / Peers</small><h3>Daisy</h3></div><figure><button type="button" class="view" aria-label="Enlarge · Daisy · Sketch"><img src="assets/petals/daisy-sketch.webp" width="740" height="1193" alt="Daisy · Sketch" loading="lazy" decoding="async"></button><figcaption>Sketch</figcaption></figure><figure><button type="button" class="view" aria-label="Enlarge · Daisy · AI-generated image"><img src="assets/petals/daisy-image.webp" width="1024" height="1024" alt="Daisy · AI-generated image" loading="lazy" decoding="async"></button><figcaption>AI-generated image</figcaption></figure><figure><button type="button" class="view" aria-label="Enlarge · Daisy · 3D model"><img src="assets/petals/daisy-model.webp" width="536" height="568" alt="Daisy · 3D model" loading="lazy" decoding="async"></button><figcaption>3D model</figcaption></figure></div></div>
+</div></section>
+
+<section id="interaction" class="chapter"><div class="wrap">
+ <div class="eyebrow"><span>03 / Interaction design</span><i></i></div>
+ <div class="heading"><h2>The face is<br> the <em>input.</em></h2><p>In the installation, a camera follows one face at a time. MediaPipe tracks facial movements and sends values to TouchDesigner. I mapped two familiar gestures to different changes on the screen.</p></div>
+ <div class="signal">
+  <div class="gestures">
+   <article><h3>Blink</h3><p>A blink moves the viewer between the rose, lily and daisy. Each scene brings a different set of comments into view.</p></article>
+   <article><h3>Smile</h3><p>As the viewer smiles, the flower twists and fades. I used the smile to explore what it costs to keep looking agreeable under scrutiny.</p></article>
+  </div><button type="button" class="view" aria-label="Enlarge · Interaction diagram · camera, viewer and screen"><img src="assets/petals/system-interaction-flow.webp" width="1638" height="1164" alt="Interaction diagram · camera, viewer and screen" loading="lazy" decoding="async"></button>
+ </div>
+ <div class="grid pair diagrams">
+  <figure><button type="button" class="view" aria-label="Enlarge · MediaPipe facial landmarks and channel ranges"><img src="assets/petals/system-face-channels.webp" width="1562" height="994" alt="MediaPipe facial landmarks and channel ranges" loading="lazy" decoding="async"></button><figcaption>MediaPipe / Blink and smile channels</figcaption></figure>
+  <figure><button type="button" class="view" aria-label="Enlarge · TouchDesigner particle network"><img src="assets/petals/system-touchdesigner.webp" width="775" height="361" alt="TouchDesigner particle network" loading="lazy" decoding="async"></button><figcaption>TouchDesigner / Particle network</figcaption></figure>
+ </div>
+ <figure class="output"><button type="button" class="view" aria-label="Enlarge · Rose, lily and daisy · three states of the installation"><img src="assets/petals/output.webp" width="3000" height="1075" alt="Rose, lily and daisy · three states of the installation" loading="lazy" decoding="async"></button><figcaption>Screen output / Fragments of speech surface as the flowers break apart.</figcaption></figure>
+</div></section>
+
+<section id="posters" class="chapter"><div class="wrap">
+ <div class="eyebrow"><span>04 / Motion posters</span><i></i></div>
+ <div class="heading"><h2>Three portraits<br> <em>in motion.</em></h2><p>I layered each flower over a face and linked the movement of the lines and colours to the music. Play the three poster films below to see how the portraits change over time.</p></div><div class="films">
+ <figure class="film rose">
+  <div class="player">
+   <video controls playsinline preload="none" width="906" height="1280" poster="assets/petals/rose-poster.webp" src="assets/petals/rose.mp4" aria-label="Rose motion poster with music" aria-describedby="rose-caption"></video>
+   <button type="button" class="play" hidden aria-label="Play Rose motion poster"><span aria-hidden="true"></span></button>
+  </div>
+  <figcaption id="rose-caption"><small>01 / Intimacy</small><h3>Rose</h3><p>A partner’s expectations wind around the face.</p></figcaption>
+ </figure>
+ <figure class="film lily">
+  <div class="player">
+   <video controls playsinline preload="none" width="906" height="1280" poster="assets/petals/lily-poster.webp" src="assets/petals/lily.mp4" aria-label="Lily motion poster with music" aria-describedby="lily-caption"></video>
+   <button type="button" class="play" hidden aria-label="Play Lily motion poster"><span aria-hidden="true"></span></button>
+  </div>
+  <figcaption id="lily-caption"><small>02 / Workplace</small><h3>Lily</h3><p>An unwritten dress code becomes a frame.</p></figcaption>
+ </figure>
+ <figure class="film daisy">
+  <div class="player">
+   <video controls playsinline preload="none" width="906" height="1280" poster="assets/petals/daisy-poster.webp" src="assets/petals/daisy.mp4" aria-label="Daisy motion poster with music" aria-describedby="daisy-caption"></video>
+   <button type="button" class="play" hidden aria-label="Play Daisy motion poster"><span aria-hidden="true"></span></button>
+  </div>
+  <figcaption id="daisy-caption"><small>03 / Peers</small><h3>Daisy</h3><p>A field of eyes follows a smile.</p></figcaption>
+ </figure></div>
+</div></section>
+
+<section id="exhibition" class="chapter"><div class="wrap">
+ <div class="eyebrow"><span>05 / Exhibition</span><i></i></div>
+ <div class="heading"><h2>At the <em>installation.</em></h2><p>The laptop ran the TouchDesigner network while a second screen showed the portrait. Behind the screens, the printed board brought the comments, flower studies and interaction diagrams together.</p></div><div class="grid photos"><button type="button" class="view" aria-label="Enlarge · Installation and full exhibition board"><img src="assets/petals/show-3.webp" width="1280" height="1707" alt="Installation and full exhibition board" loading="lazy" decoding="async"></button><button type="button" class="view" aria-label="Enlarge · Laptop running the node network beside the display"><img src="assets/petals/show-1.webp" width="1280" height="1707" alt="Laptop running the node network beside the display" loading="lazy" decoding="async"></button><button type="button" class="view" aria-label="Enlarge · Rose on the monitor beneath the three posters"><img src="assets/petals/show-2.webp" width="1280" height="1707" alt="Rose on the monitor beneath the three posters" loading="lazy" decoding="async"></button></div><details><summary><span>Original research board</span><small lang="zh-Hans">完整展板</small></summary>
+ <p class="note">The original board includes interview charts. It does not specify the sample size or how the percentages were calculated.</p>
+ <a class="original" href="assets/petals/board.webp" target="_blank" rel="noopener">Open full resolution ↗</a>
+ <button type="button" class="view" aria-label="Enlarge · Fading Petals with Chains · complete research board"><img src="assets/petals/board.webp" width="3250" height="6889" alt="Fading Petals with Chains · complete research board" loading="lazy" decoding="async"></button></details>
+</div></section>
+</main>
+<footer><div class="wrap"><a href="index.html#petals">← Back to work</a><a href="animals.html">Next <span>/</span> Animals ↗</a></div></footer>
+<dialog aria-label="Artwork viewer"><div class="tools"><span id="label" aria-live="polite"></span>
+<button class="zoom" aria-label="Zoom in">＋</button><button class="close" aria-label="Close">×</button></div>
+<div class="canvas"><img alt=""></div>
+<div class="controls"><button class="prev" aria-label="Previous image">←</button><span class="count"></span><button class="next" aria-label="Next image">→</button></div></dialog>
+</body></html>

@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tongyun Confluence — Wenhui Dong</title>
+  <meta name="description" content="A museum XR design study following a canal boat through four ports and four dynasties on China’s Grand Canal. Research and design by Wenhui Dong and team.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/tongyun.css">
+  <script defer src="assets/js/tongyun.js"></script>
+</head>
+<body>
+<a href="#overview" class="skip">Skip to project</a>
+<header class="bar">
+  <a class="brand" href="index.html#start"><b>hika</b> Wenhui</a>
+  <nav aria-label="Case study">
+    <a href="#overview" aria-current="location">Overview</a>
+    <a href="#research">Research</a>
+    <a href="#mr">MR</a>
+    <a href="#vr">VR</a>
+    <a href="#technical">Technology</a>
+    <a href="#archive">Outcomes</a>
+  </nav>
+  <a href="index.html#tongyun" class="back">← &nbsp; Back to work</a>
+  <i aria-hidden="true"></i>
+</header>
+<main>
+  <section id="overview" class="hero night">
+    <img class="panorama" src="assets/tongyun/hero.webp" alt="Boats pass beneath an arched stone bridge between canal-side houses, against a golden moon." width="3000" height="1301" fetchpriority="high">
+    <div class="mast">
+      <p class="eyebrow">Master’s project &nbsp; · &nbsp; 2025–2026</p>
+      <h1><span class="title">Tongyun<span class="seal" lang="zh-Hans" aria-hidden="true">通运<br>共生</span></span> <em>Confluence</em></h1>
+      <p>An XR journey through the history<br> of transport on China’s Grand Canal</p>
+    </div>
+    <div class="aside"><p class="eyebrow">The Grand Canal</p><p>One boat, four ports,<br>four dynasties.</p></div>
+    <div class="waterline" aria-label="Explore the four port chapters">
+      <a href="#hangzhou">Hangzhou</a><a href="#yangzhou">Yangzhou</a><a href="#huaian">Huai’an</a><a href="#tongzhou">Tongzhou</a>
+    </div>
+  </section>
+  <section class="wrap block intro">
+    <p class="chapter"><span>01</span> Project overview</p>
+    <h2>What can one boat tell us<br> about <em>an entire canal?</em></h2>
+    <div class="columns">
+      <div class="copy">
+        <p>In a gallery in Hangzhou, a visitor can see a wooden canal boat in exquisite detail. What is harder to see is the work that kept it moving. Who chose the cargo? Who coordinated the boats at a busy wharf? Where did the grain go?</p>
+        <p>Our team designed an extended reality (XR) experience around the museum’s boat model. In mixed reality (MR), visitors take the vessel apart, rebuild it and load it with cargo. In virtual reality (VR), they follow that cargo north through four port cities.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>My role</dt><dd>Project lead · First author</dd></div>
+        <div><dt>Context</dt><dd>Beijing–Hangzhou Grand Canal Museum, Hangzhou</dd></div>
+        <div><dt>Output</dt><dd>XR design study · Research paper</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section id="research">
+    <div class="wrap block site split">
+      <figure>
+        <a class="inspect" href="assets/tongyun/museum.webp"><img src="assets/tongyun/museum.webp" width="1608" height="1206" loading="lazy" alt="A visitor facing suspended boat models in the museum gallery."></a>
+        <figcaption>Fig. 02 &nbsp; / &nbsp; The Grand Canal and Canal Transport gallery</figcaption>
+      </figure>
+      <div>
+        <p class="chapter"><span>02</span> Research</p>
+        <h2>Reading the <em>gallery</em></h2>
+        <p>In the museum’s permanent exhibition, visitors can read about the construction of the canal and study models of different boats. Yet the hull conceals the very spaces that explain what a vessel could carry.</p>
+        <p><strong>Our research question</strong><br>How could loading one vessel help a visitor understand the relationships between trade, government and daily life across the canal?</p>
+        <p class="source">Paper §§ 1, 5.2.1–5.2.2 &nbsp; · &nbsp; Site selection</p>
+      </div>
+    </div>
+    <div class="study">
+      <div class="wrap block">
+        <p class="eyebrow">Literature &amp; precedent review &nbsp; / &nbsp; Paper §§ 2–3</p>
+        <h2>Where does the <em>story</em> begin?</h2>
+        <div class="split gap">
+          <div class="copy">
+            <h3>Two ways of using XR</h3>
+            <p>Qing Li’s Grand Canal virtual tour study (2024) connects distant sites through panoramic navigation. A visitor can follow the waterway, but the logistics that connected those sites are harder to follow.</p>
+            <p>Awadalla (2023) describes how the Jinsha Site Museum reconstructs artefacts in 3D and how the Kennedy Space Center recreates a spacewalk. We asked how an encounter like this could carry a visitor beyond a single exhibit.</p>
+            <p><strong>Our starting point was a task.</strong> Load a vessel in the gallery, then follow that vessel into the network that gave its cargo a purpose.</p>
+          </div>
+          <figure class="matrix">
+            <div class="axis">Narrative structure ↑</div>
+            <div class="quadrants">
+              <div><b>Object stories</b>Game-like encounters around an individual artefact</div>
+              <div><b>Tongyun Confluence</b>A transport task linking objects, ports and people</div>
+              <div><b>Object display</b>3D reconstructions and museum overlays</div>
+              <div><b>Spatial exploration</b>Panoramic tours of the Grand Canal</div>
+            </div>
+            <div class="axis bottom"><span>Single artefact</span><span>Complex system →</span></div>
+            <figcaption>Study positioning adapted from presentation slide 5. The axes describe design approaches.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+    <div class="wrap block method">
+      <p class="eyebrow">Historical research &nbsp; / &nbsp; Paper § 4</p>
+      <h2>Following the <em>grain</em></h2>
+      <p class="lead">We read the history of the canal through the grain tribute system, in which grain travelled by water to supply the capital. The same routes supported commercial exchange and the livelihoods of port communities.</p>
+      <div class="split">
+        <div>
+          <p class="eyebrow">From historical sources to visitor actions</p>
+          <ol class="threads">
+            <li><h3>Governance</h3><p>Canals linked the Yellow and Yangtze river basins under the Sui and Tang. Later dynasties changed the routes and rules. In Huai’an, visitors see how officials organised the movement of boats.</p></li>
+            <li><h3>Commodity circulation</h3><p>Grain shared the waterway with porcelain, silk, tea and other goods. Selecting cargo makes the limits of a single hold visible.</p></li>
+            <li><h3>Ports and settlements</h3><p>Wharves connected water routes to streets and markets. The journey repeatedly shifts between the deck and the shore.</p></li>
+            <li><h3>Everyday life</h3><p>Schedules and labour shaped the rhythm of a port. A command on deck or a vendor’s call gives visitors a reason to look around.</p></li>
+          </ol>
+        </div>
+        <figure class="map paper">
+          <a class="inspect" href="assets/tongyun/route.webp"><img src="assets/tongyun/route.webp" alt="The northbound route from Hangzhou through Yangzhou and Huai’an to Tongzhou, marked on a historical map." width="2000" height="2840" loading="lazy"></a>
+          <figcaption>Route study &nbsp; / &nbsp; South to north</figcaption>
+        </figure>
+      </div>
+      <figure class="method-figure">
+        <p class="eyebrow">Research method &nbsp; / &nbsp; From historical literature to XR</p>
+        <ol class="method-line">
+          <li><b>Read the sources</b>Trace how grain, people and goods moved along the canal.</li>
+          <li><b>Choose an object</b>Find a vessel whose structure reveals how the work was done.</li>
+          <li><b>Build the route</b>Connect four ports from south to north and four periods from Song to Qing.</li>
+          <li><b>Design the actions</b>Let visitors handle the boat in MR and follow its journey in VR.</li>
+        </ol>
+        <figcaption>Method adapted from the research presentation, slides 7–9.</figcaption>
+      </figure>
+    </div>
+    <div class="night theory">
+      <div class="wrap block">
+        <p class="eyebrow">Theoretical framework &nbsp; / &nbsp; Paper § 5.1</p>
+        <h2>How theory shaped <em>the experience</em></h2>
+        <div class="theory-list">
+          <div><h3>Heidegger’s fourfold</h3><p>We used the fourfold as a way to think about the visitor, the object, the atmosphere and the meanings of a place. The physical boat anchors the experience while the soundscape and encounters on shore establish its social world.</p></div>
+          <div><h3>Telepresence</h3><p>Steuer’s account of vividness and interactivity guided two choices. Spatial sound directs attention beyond the field of view, and hand tracking links a gesture to a specific change in the boat.</p></div>
+          <div><h3>Linear cultural heritage</h3><p>The progression from point to route to region described by Zhang and colleagues informed the four-port structure. A recurring vessel connects separate places and introduces changes across dynasties.</p></div>
+        </div>
+        <details>
+          <summary>View the original theory-to-design table <small>Paper · Fig. 01</small></summary>
+          <a class="inspect" href="assets/tongyun/framework.webp"><img src="assets/tongyun/framework.webp" width="2000" height="719" loading="lazy" alt="Table mapping the fourfold, telepresence and linear heritage to design strategies and XR implementation."></a>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section id="mr">
+    <div class="wrap block">
+      <p class="chapter"><span>03</span> Mixed reality</p>
+      <div class="split vessel">
+        <div>
+          <h2>Inside a <em>canal boat</em></h2>
+          <p>We needed an object that could travel between ports, reveal how transport worked and change visibly across periods. A canal boat met all three criteria. Its hull, cabins and hold show what it carried and how its crew lived and worked.</p>
+          <p>We based the first model on a Northern Song vessel depicted in <cite>Along the River During the Qingming Festival</cite>. Visitors align the headset view with the museum model, separate the parts and rebuild the vessel by hand.</p>
+        </div>
+        <figure class="paper">
+          <a class="inspect" href="assets/tongyun/assembly.webp"><img src="assets/tongyun/assembly.webp" width="2000" height="1182" loading="lazy" alt="An assembled canal boat and its gold silhouette showing how to rotate and inspect the model."></a>
+          <figcaption>Model study &nbsp; / &nbsp; Assembly and 360° inspection</figcaption>
+        </figure>
+      </div>
+      <div class="objects paper">
+        <figure><a class="inspect" href="assets/tongyun/parts.webp"><img src="assets/tongyun/parts.webp" width="600" height="295" loading="lazy" alt="Separated hull, cabins, mast, rigging and oar."></a><figcaption>01 &nbsp; / &nbsp; Hull, cabins, mast and rigging</figcaption></figure>
+        <figure><a class="inspect" href="assets/tongyun/layers.webp"><img src="assets/tongyun/layers.webp" width="429" height="600" loading="lazy" alt="An exploded view of the deck, cargo spaces, containers and sacks."></a><figcaption>02 &nbsp; / &nbsp; Deck and cargo hold</figcaption></figure>
+      </div>
+      <div class="split load">
+        <figure><a class="inspect" href="assets/tongyun/load.webp"><img src="assets/tongyun/load.webp" width="1871" height="1035" loading="lazy" alt="Cargo selection interface beside a top-down view of the boat."></a><figcaption>Fig. 04 &nbsp; / &nbsp; Selecting and loading cargo</figcaption></figure>
+        <div><h3>What fits in the hold?</h3>
+          <p>Visitors choose among grain, porcelain, silk, tea, copper coins and building materials. Feedback on the load and remaining capacity turns a list of commodities into a decision about space.</p>
+          <p>The loaded boat provides a natural transition into the next question. Where will the goods go?</p>
+        </div>
+      </div>
+      <div class="gallery" data-gallery>
+        <div class="gallery-head"><h3>Six steps in the gallery</h3></div>
+        <div class="track" tabindex="0" role="region" aria-label="Mixed reality interaction sequence">
+          <figure><a class="inspect" href="assets/tongyun/step1.webp"><img src="assets/tongyun/step1.webp" loading="lazy" width="795" height="484" alt="Recognise the model"></a><figcaption>01 &nbsp; / &nbsp; Recognise the model</figcaption></figure>
+          <figure><a class="inspect" href="assets/tongyun/step2.webp"><img src="assets/tongyun/step2.webp" loading="lazy" width="795" height="484" alt="Choose a component"></a><figcaption>02 &nbsp; / &nbsp; Choose a component</figcaption></figure>
+          <figure><a class="inspect" href="assets/tongyun/step3.webp"><img src="assets/tongyun/step3.webp" loading="lazy" width="795" height="484" alt="Assemble the hull"></a><figcaption>03 &nbsp; / &nbsp; Assemble the hull</figcaption></figure>
+          <figure><a class="inspect" href="assets/tongyun/step4.webp"><img src="assets/tongyun/step4.webp" loading="lazy" width="795" height="484" alt="Rotate the vessel"></a><figcaption>04 &nbsp; / &nbsp; Rotate the vessel</figcaption></figure>
+          <figure><a class="inspect" href="assets/tongyun/step5.webp"><img src="assets/tongyun/step5.webp" loading="lazy" width="795" height="484" alt="Enter the historical narrative"></a><figcaption>05 &nbsp; / &nbsp; Enter the historical narrative</figcaption></figure>
+          <figure><a class="inspect" href="assets/tongyun/step6.webp"><img src="assets/tongyun/step6.webp" loading="lazy" width="795" height="484" alt="Select and load cargo"></a><figcaption>06 &nbsp; / &nbsp; Select and load cargo</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="vr" class="night">
+    <div class="wrap block">
+      <p class="chapter"><span>04</span> Virtual reality</p>
+      <h2>Four ports on <em>one waterway</em></h2>
+      <p class="lead">The route follows grain from the productive south towards the imperial capital in the north. We paired each port with a different dynasty, compressing centuries of change into a single voyage.</p>
+      <figure class="voyage"><a class="inspect" href="assets/tongyun/map.webp"><img src="assets/tongyun/map.webp" width="1654" height="933" loading="lazy" alt="The route selection map in virtual reality, with the four ports marked along the canal."></a><figcaption>Fig. 05 &nbsp; / &nbsp; Visitors open the route map before setting out from Hangzhou.</figcaption></figure>
+      <div class="ports" role="group" aria-label="Explore a port and dynasty">
+        <a href="#hangzhou"><small>01 &nbsp; Song</small>Hangzhou</a>
+        <a href="#yangzhou"><small>02 &nbsp; Yuan</small>Yangzhou</a>
+        <a href="#huaian"><small>03 &nbsp; Ming</small>Huai’an</a>
+        <a href="#tongzhou"><small>04 &nbsp; Qing</small>Tongzhou</a>
+      </div>
+      <div class="scenes">
+        <figure id="hangzhou"><a class="inspect" href="assets/tongyun/bridge.webp"><img width="1654" height="943" loading="lazy" src="assets/tongyun/bridge.webp" alt="Crowds cross an arched bridge above a boat on Hangzhou’s busy waterfront."></a><figcaption><h3>Hangzhou · Departure</h3><p>At the southern end of the journey, crews make ready for departure. A bridge frames the first glimpse of trade and daily life on both banks.</p></figcaption></figure>
+        <figure id="yangzhou"><a class="inspect" href="assets/tongyun/market.webp"><img width="1659" height="935" loading="lazy" src="assets/tongyun/market.webp" alt="A street market in the Yangzhou port scene."></a><figcaption><h3>Yangzhou · Exchange</h3><p>Market stalls bring the cargo back into view. The city chapter connects long-distance shipping to the local people who trade and handle goods.</p></figcaption></figure>
+        <figure id="huaian"><a class="inspect" href="assets/tongyun/control.webp"><img width="1661" height="937" loading="lazy" src="assets/tongyun/control.webp" alt="A sepia waterway scene with a route chart and fleet in Huai’an."></a><figcaption><h3>Huai’an · Regulation</h3><p>The focus shifts to water management and the coordination of boats. This chapter explores the engineering and administrative work behind the movement of grain.</p></figcaption></figure>
+        <figure id="tongzhou"><a class="inspect" href="assets/tongyun/arrival.webp"><img width="1860" height="931" loading="lazy" src="assets/tongyun/arrival.webp" alt="The Tongzhou waterfront and its red gates at sunset."></a><figcaption><h3>Tongzhou · Arrival</h3><p>The northern port connects the cargo to the capital. The grain loaded at the start of the journey now has a political purpose as part of the imperial supply system.</p></figcaption></figure>
+      </div>
+    </div>
+    <div class="closeup">
+      <div class="wrap block">
+        <p class="eyebrow">A closer look &nbsp; / &nbsp; Paper § 5.2.4</p>
+        <h2>Six moments in <em>Hangzhou</em></h2>
+        <p class="lead">We chose Hangzhou, historically known as Lin’an, for the detailed case study. The visitor steps aboard, sees the port through a crew member’s eyes and finally looks back at the city from a distance. Each change of viewpoint has a cue.</p>
+        <div class="split">
+          <figure class="paper"><a class="inspect" href="assets/tongyun/characters.webp"><img src="assets/tongyun/characters.webp" width="1692" height="1362" loading="lazy" alt="Narrative sketches linking labourers, officials, traders and other figures to encounters on the route."></a><figcaption>Character and dialogue study &nbsp; / &nbsp; Hangzhou</figcaption></figure>
+          <ol class="threads">
+            <li><h3>Wharf</h3><p>Board the boat and check the cargo. A tea stall and archway mark the point of departure.</p></li>
+            <li><h3>Port</h3><p>Touch the deck and listen for commands as boats line up and a messenger passes.</p></li>
+            <li><h3>Under the bridge</h3><p>Look up at pedestrians. Focusing on a trader, official or labourer triggers a short exchange.</p></li>
+            <li><h3>Open water</h3><p>Follow a drifting lantern. Wind and music carry the scene between busy stretches of shore.</p></li>
+            <li><h3>Market</h3><p>Turn towards a vendor’s call to find cloth, grain sacks and wine jars on the bank.</p></li>
+            <li><h3>City gate</h3><p>The view pulls back to reveal fields, lights and distant hills as the voyage continues north.</p></li>
+          </ol>
+        </div>
+        <details><summary>View the experience flow <small>Paper · Fig. 06</small></summary>
+          <a class="inspect" href="assets/tongyun/sequence.webp"><img src="assets/tongyun/sequence.webp" width="1609" height="675" loading="lazy" alt="Sequence from MR cargo loading through six Hangzhou scenes, with perspectives, touchpoints and scenery."></a>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section id="technical" class="wrap block">
+    <p class="chapter"><span>05</span> Technology &nbsp; / &nbsp; Paper § 5.3</p>
+    <h2>One gesture at <em>a time</em></h2>
+    <div class="split tech">
+      <div>
+        <h3>Hand tracking on Meta Quest 3</h3>
+        <p>Reaching for an oar could also move the visitor or activate a nearby object. To keep these actions separate, we gave each kind of input a priority.</p>
+        <ol class="threads">
+          <li><h3>Chapter transitions</h3><p>A story event takes control of input until the transition ends.</p></li>
+          <li><h3>Movement</h3><p>Visitors can move through the scene. Navigation pauses during precise hand movements.</p></li>
+          <li><h3>Object handling</h3><p>Distance and gesture identify the intended object. Once the visitor grasps an oar, that action has exclusive use of the hand.</p></li>
+        </ol>
+      </div>
+      <figure><a class="inspect" href="assets/tongyun/system.webp"><img src="assets/tongyun/system.webp" width="2400" height="1522" loading="lazy" alt="Architecture diagram linking the four city chapters to event triggers, Unity modules and performance optimisation."></a><figcaption>System architecture &nbsp; / &nbsp; Narrative, interaction and simulation</figcaption></figure>
+    </div>
+    <details open>
+      <summary>Building the experience in Unity <small>Production process</small></summary>
+      <div class="columns">
+        <div><h3>Chapters and scenes</h3><p>A finite state machine manages chapter changes. Behaviour trees sequence actions within each chapter. Separate Unity modules handle scenes, spatial audio and the physics of buoyancy and drag.</p></div>
+        <div><h3>Detail at different distances</h3><p>We reduced the models to 1,000–20,000 polygons with ZBrush, then baked surface detail into texture maps in Substance Painter. Unity switches to simpler models as objects recede from the boat.</p></div>
+      </div>
+    </details>
+  </section>
+  <section id="archive" class="night">
+    <div class="wrap block">
+      <p class="chapter"><span>06</span> Outcomes</p>
+      <div class="gallery" data-gallery>
+        <div class="gallery-head"><h2>Along <em>the canal</em></h2></div>
+        <div class="track" tabindex="0" role="region" aria-label="Selected design renderings">
+          <figure><a class="inspect" href="assets/tongyun/structure.webp"><img src="assets/tongyun/structure.webp" loading="lazy" width="1872" height="930" alt="MR · Layered disassembly of the vessel"></a><figcaption>01 &nbsp; / &nbsp; MR · Layered disassembly of the vessel</figcaption></figure>
+          <figure><a class="inspect" href="assets/tongyun/load.webp"><img src="assets/tongyun/load.webp" loading="lazy" width="1871" height="1035" alt="MR · Loading cargo into the hold"></a><figcaption>02 &nbsp; / &nbsp; MR · Loading cargo into the hold</figcaption></figure>
+          <figure><a class="inspect" href="assets/tongyun/map.webp"><img src="assets/tongyun/map.webp" loading="lazy" width="1654" height="933" alt="VR · Selecting a port on the route map"></a><figcaption>03 &nbsp; / &nbsp; VR · Selecting a port on the route map</figcaption></figure>
+          <figure><a class="inspect" href="assets/tongyun/bridge.webp"><img src="assets/tongyun/bridge.webp" loading="lazy" width="1654" height="943" alt="Hangzhou · Passing beneath the bridge"></a><figcaption>04 &nbsp; / &nbsp; Hangzhou · Passing beneath the bridge</figcaption></figure>
+          <figure><a class="inspect" href="assets/tongyun/wharf.webp"><img src="assets/tongyun/wharf.webp" loading="lazy" width="1664" height="936" alt="Hangzhou · Boarding at the wharf"></a><figcaption>05 &nbsp; / &nbsp; Hangzhou · Boarding at the wharf</figcaption></figure>
+          <figure><a class="inspect" href="assets/tongyun/cargo.webp"><img src="assets/tongyun/cargo.webp" loading="lazy" width="1659" height="933" alt="Hangzhou · Preparing the cargo"></a><figcaption>06 &nbsp; / &nbsp; Hangzhou · Preparing the cargo</figcaption></figure>
+          <figure><a class="inspect" href="assets/tongyun/street.webp"><img src="assets/tongyun/street.webp" loading="lazy" width="1654" height="931" alt="Yangzhou · A street by the canal"></a><figcaption>07 &nbsp; / &nbsp; Yangzhou · A street by the canal</figcaption></figure>
+          <figure><a class="inspect" href="assets/tongyun/market.webp"><img src="assets/tongyun/market.webp" loading="lazy" width="1659" height="935" alt="Yangzhou · A market on the bank"></a><figcaption>08 &nbsp; / &nbsp; Yangzhou · A market on the bank</figcaption></figure>
+          <figure><a class="inspect" href="assets/tongyun/control.webp"><img src="assets/tongyun/control.webp" loading="lazy" width="1661" height="937" alt="Huai’an · Managing the waterway"></a><figcaption>09 &nbsp; / &nbsp; Huai’an · Managing the waterway</figcaption></figure>
+          <figure><a class="inspect" href="assets/tongyun/arrival.webp"><img src="assets/tongyun/arrival.webp" loading="lazy" width="1860" height="931" alt="Tongzhou · Approaching the capital"></a><figcaption>10 &nbsp; / &nbsp; Tongzhou · Approaching the capital</figcaption></figure>
+        </div>
+      </div>
+      <div class="boards">
+        <h3>Original project boards</h3>
+        <div class="columns">
+          <figure><a class="inspect" href="assets/tongyun/board-mr.webp"><img src="assets/tongyun/board-mr.webp" width="3100" height="4429" loading="lazy" alt="Chinese-language board with annotated boat construction, loading studies and MR interfaces."></a><figcaption>01 &nbsp; / &nbsp; Boat structure and mixed reality</figcaption></figure>
+          <figure><a class="inspect" href="assets/tongyun/board-vr.webp"><img src="assets/tongyun/board-vr.webp" width="3100" height="4429" loading="lazy" alt="Chinese-language board with the route, characters and virtual reality scenes."></a><figcaption>02 &nbsp; / &nbsp; Route narrative and virtual reality</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap block reflection">
+    <p class="eyebrow">Research contribution &nbsp; / &nbsp; Paper § 6</p>
+    <h2>What travels <em>with the boat?</em></h2>
+    <div class="columns">
+      <p>Our approach to interpreting a long heritage route starts with an object that moves. Each stop reveals a different relationship. A sack of grain takes up space in the hold, passes through a regulated waterway and eventually feeds a capital.</p>
+      <p>The study describes the design and its implementation. How visitors interpret the journey remains an open question. After leaving the gallery, could they explain how a decision made in Hangzhou mattered to someone in Tongzhou?</p>
+    </div>
+    <div class="credits">
+      <div><p class="eyebrow">Research paper</p><h3>Tongyun Confluence: XR Interaction and Experience Design for the Grand Canal Transport Culture in China</h3></div>
+      <div>
+        <p class="eyebrow">Authors</p>
+        <p><strong>Wenhui Dong</strong>, Yuehan Wang, Pengjing Li, Xiaoyang Zhu, Yue Jiang and Chenxi Qi</p>
+        <p>EDNA Joint Institute (NACAA)<br>China Academy of Art, Hangzhou, China</p>
+        <p class="source">Florence Heri-Tech presentation &nbsp; / &nbsp; Wenhui Dong and Yuehan Wang</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="night">
+  <div class="wrap"><a href="index.html#tongyun">← &nbsp; Back to work</a><a href="#overview">Back to top &nbsp; ↑</a></div>
+</footer>
+<dialog aria-label="Image preview">
+  <div class="preview-bar"><p></p><button type="button" class="zoom">Zoom in</button><button type="button" class="close">Close ×</button></div>
+  <div class="canvas" tabindex="0"><img alt=""></div>
+</dialog>
+</body>
+</html>
